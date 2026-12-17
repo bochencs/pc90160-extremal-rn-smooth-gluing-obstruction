@@ -1,0 +1,39 @@
+Field identities and cubic coefficients passed
+Jump coefficients and all 1000 exact cancellation conditions passed
+Rational scales passed, smallest jump exponent 93/20, final gap 49983/800000
+Lean 4.35.0 polar identities, record propagation and comparison passed (9/9 standard-axiom theorems)
+'PC90160.polar_components' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC90160.rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC90160.remove_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC90160.record_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC90160.record_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC90160.ratio_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC90160.endpoint_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC90160.first_hit_records' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC90160.comparison_from_records' depends on axioms: [propext, Classical.choice, Quot.sound]
+ALL VERIFICATION CHECKS PASSED
+V*=0.000 A=0.00800 n=160 worst=ray 3.6e-11 mass=1.699e-06 cubic=3.734e-08 control=0.29
+V*=0.000 A=0.00400 n=160 worst=ray 6.9e-11 mass=1.059e-07 cubic=1.165e-09 control=1.16
+V*=0.000 A=0.00200 n=160 worst=ray 4.78e-11 mass=6.616e-09 cubic=3.64e-11 control=4.66
+V*=0.000 A=0.00100 n=160 worst=ray 2.49e-11 mass=4.134e-10 cubic=1.137e-12 control=18.64
+observed mass and cubic orders [[4.0034, 5.0021], [4.0009, 5.0005], [4.0002, 5.0001]]
+V*=0.000 A=0.00800 n=224 worst=ray 8.54e-11 mass=1.699e-06 cubic=3.734e-08 control=0.29
+V*=0.000 A=0.00400 n=224 worst=ray 4.81e-11 mass=1.059e-07 cubic=1.165e-09 control=1.16
+V*=0.000 A=0.00200 n=224 worst=ray 3.61e-11 mass=6.615e-09 cubic=3.64e-11 control=4.66
+V*=0.000 A=0.00100 n=224 worst=ray 6.73e-11 mass=4.134e-10 cubic=1.137e-12 control=18.64
+observed mass and cubic orders [[4.0034, 5.0021], [4.0009, 5.0005], [4.0003, 5.0001]]
+V*=0.125 A=0.00800 n=160 worst=ray 5.74e-11 mass=6.498e-06 cubic=8.504e-08 control=0.10
+V*=0.125 A=0.00400 n=160 worst=ray 9.17e-11 mass=4.061e-07 cubic=2.653e-09 control=0.40
+V*=0.125 A=0.00200 n=160 worst=ray 5.59e-11 mass=2.538e-08 cubic=8.288e-11 control=1.59
+V*=0.125 A=0.00100 n=160 worst=ray 8.06e-11 mass=1.586e-09 cubic=2.59e-12 control=6.34
+observed mass and cubic orders [[4.0, 5.0023], [4.0, 5.0006], [4.0, 5.0001]]
+V*=0.125 A=0.00800 n=224 worst=ray 1.44e-10 mass=6.498e-06 cubic=8.504e-08 control=0.10
+V*=0.125 A=0.00400 n=224 worst=ray 8.17e-11 mass=4.061e-07 cubic=2.653e-09 control=0.40
+V*=0.125 A=0.00200 n=224 worst=ray 1.67e-10 mass=2.538e-08 cubic=8.288e-11 control=1.59
+V*=0.125 A=0.00100 n=224 worst=ray 1.14e-10 mass=1.586e-09 cubic=2.59e-12 control=6.34
+observed mass and cubic orders [[4.0, 5.0023], [4.0, 5.0006], [3.9999, 5.0001]]
+two paths, A=0.002, |P-K| at upper/lower heights [2.684561269289727e-06, 5.277238031539783e-06]
+two paths, A=0.001, |P-K| at upper/lower heights [8.386962468318175e-08, 1.6427595596378104e-07]
+two paths, A=0.0005, |P-K| at upper/lower heights [2.6207142638860826e-09, 5.1285980904756605e-09]
+observed orders on the two paths [[5.0004, 5.0056], [5.0001, 5.0014]]
+INDEPENDENT U-SERIES CHECKS PASSED
